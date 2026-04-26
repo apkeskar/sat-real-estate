@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+backend/.venv/
+*.egg-info/
+dist/
+build/
+.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Data cache (generated at runtime)
+backend/data/rera_cache.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv .venv)",
+      "Bash(.venv/Scripts/pip install *)",
+      "Bash(timeout 10 .venv/Scripts/python -c ' *)",
+      "Bash(.venv/Scripts/python -c ' *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(.venv/Scripts/python -m uvicorn main:app --host 127.0.0.1 --port 8000)",
+      "Bash(curl -s http://127.0.0.1:8000/api/health)",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/cities\")",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); [print\\(f'  {c[\\\\\"id\\\\\"]:15} {c[\\\\\"name\\\\\"]:20} grade={c[\\\\\"investment_grade\\\\\"]} score={c[\\\\\"growth_score\\\\\"]}'\\) for c in d]\")",
+      "Bash(pkill -f \"uvicorn main:app\")",
+      "Bash(python -c ' *)",
+      "PowerShell(Stop-Process *)",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/health\")",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); [print\\(f'  {c[\\\\\"name\\\\\"]:20} {c[\\\\\"investment_grade\\\\\"]}'\\) for c in d]\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/cities/pune\")",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\('  name:', d['name'], '| center:', d['center']\\)\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/cities/\")",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); [print\\(f'  {c[\\\\\"name\\\\\"]:20} grade={c[\\\\\"investment_grade\\\\\"]} score={c[\\\\\"growth_score\\\\\"]}'\\) for c in d]\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/recommendations/pune\")",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\('  Score:', d['composite_score'], '| Grade:', d['grade'], '| Outlook:', d['investment_outlook'][:60]\\)\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/satellite/pune/metrics/2025\")",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\('  Built-up:', d['built_up_km2'], 'km² | Night light growth 5yr:', d['night_light_growth_pct_5yr'], '%'\\)\")",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); [print\\(f'  {c[\\\\\"name\\\\\"]:20} grade={c[\\\\\"investment_grade\\\\\"]}'\\) for c in d]\")",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(' ', d['name'], d['state']\\)\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/prices/pune/submarkets\")",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); sms=d['submarkets'][:3]; [print\\(f'  {s[\\\\\"name\\\\\"]:20} ₹{s[\\\\\"current_price_sqft\\\\\"]}/sqft score={s[\\\\\"investment_score\\\\\"]}'\\) for s in sms]\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/rera/pune/projects\")",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); [print\\(f'  {p[\\\\\"name\\\\\"]:30} {p[\\\\\"status\\\\\"]}'\\) for p in d['projects'][:4]]\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/api/recommendations/cities\")",
+      "Bash(PYTHONIOENCODING=utf-8 curl -s \"http://127.0.0.1:8000/api/recommendations/cities\")",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(docker --version)",
+      "Bash(railway --version)",
+      "Bash(gh auth *)"
+    ]
+  }
+}
